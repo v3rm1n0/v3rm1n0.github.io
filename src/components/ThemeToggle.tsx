@@ -1,17 +1,12 @@
 import * as stylex from '@stylexjs/stylex';
 import {IconButton} from '@astryxdesign/core/IconButton';
 import {type Mode, nextMode} from '../theme';
+import {ThemeModeIcon} from './icons';
 
 const LABELS: Record<Mode, string> = {
   system: 'Switch to light theme',
   light: 'Switch to dark theme',
   dark: 'Switch to system theme',
-};
-
-const GLYPHS: Record<Mode, string> = {
-  system: '◐',
-  light: '☀',
-  dark: '☾',
 };
 
 const styles = stylex.create({
@@ -43,8 +38,8 @@ export function ThemeToggle({mode, onChange}: ThemeToggleProps) {
       size="sm"
       xstyle={styles.button}
       icon={
-        <span aria-hidden="true" {...stylex.props(styles.glyph)}>
-          {GLYPHS[mode]}
+        <span {...stylex.props(styles.glyph)}>
+          <ThemeModeIcon mode={mode} />
         </span>
       }
       onClick={() => onChange(nextMode(mode))}

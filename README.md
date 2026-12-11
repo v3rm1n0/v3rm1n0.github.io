@@ -121,7 +121,7 @@ runtime.
 | Icons | Source | Licence |
 | --- | --- | --- |
 | Codeberg, GitHub, Matrix | [dashboardicons.com](https://dashboardicons.com) (`homarr-labs/dashboard-icons`) | Apache-2.0 |
-| mail, key, external-link | Lucide, via [opensvg.dev](https://opensvg.dev) | ISC |
+| mail, key, external-link, sun, moon, monitor | Lucide, via [opensvg.dev](https://opensvg.dev) | ISC |
 
 Brand marks live in `src/icons/` as SVG files and keep their own colours — a
 logo that isn't its own colour stops being recognisable. Vite inlines them as
